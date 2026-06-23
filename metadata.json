@@ -1,0 +1,8 @@
+{
+  "name": "Gaming Store",
+  "description": "A gaming store marketplace with digital keys",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
